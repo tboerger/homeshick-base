@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.5.0](https://github.com/tboerger/homeshick-base/compare/v1.4.0...v1.5.0) (2026-11-30)
+
+* automated release update [skip ci] ([4583b2c](https://github.com/tboerger/homeshick-base/commit/4583b2cd7cafce50ee0b2c6dce4f8099a6314293))
+* automated release update [skip ci] ([992baf5](https://github.com/tboerger/homeshick-base/commit/992baf50381c74b6a57f61bb2409972579dcfc9a))
+* automated release update [skip ci] ([fac0843](https://github.com/tboerger/homeshick-base/commit/fac0843b022c11c983a790c0fd3c2c1a80456015))
+
+### Features
+
+* replace deprecated grep options ([9341550](https://github.com/tboerger/homeshick-base/commit/9341550b849095dc4dc6c4bca566e3d073b3cb63))
+
+### Dependencies
+
+* **mise:** update dependency betterleaks to v1.10.1 ([#27](https://github.com/tboerger/homeshick-base/issues/27)) ([b2fa524](https://github.com/tboerger/homeshick-base/commit/b2fa524f6721691890e08e30b74ff25fc3eb088d))
+* **mise:** update dependency prek to v0.5.11 ([#28](https://github.com/tboerger/homeshick-base/issues/28)) ([47664b6](https://github.com/tboerger/homeshick-base/commit/47664b63ac29b21e99f2b893e4de28be6c0c58c8))
+* **mise:** update dependency prek to v0.5.12 ([#29](https://github.com/tboerger/homeshick-base/issues/29)) ([12da73b](https://github.com/tboerger/homeshick-base/commit/12da73b4fdd37dfb4ecbf3a7a12cfd68a2e3f25c))
+
 ## [1.4.0](https://github.com/tboerger/homeshick-base/compare/v1.3.0...v1.4.0) (2026-11-09)
 
 ### Features
